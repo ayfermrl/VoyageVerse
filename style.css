@@ -1,0 +1,48 @@
+.op-02{
+    opacity: 0.2;
+}
+.op-04{
+    opacity: 0.4;
+}
+.fs-12{
+    font-size: 12px;
+}
+
+body{
+    background-color: #f7f7f7;
+}
+.buton{
+    background-color: #e45722;
+    color: #f7f7f7;
+}
+.butonh:hover{
+    background-color: #dd501b;
+    color: #f7f7f7;
+}
+.dropdown-menu{
+    background-color:#f7f7f7;
+}
+.dropdown-item{
+    color:#1f2933;
+}
+.dropdown-item:hover{
+    background-color:#e45722;
+    color: #f7f7f7;
+}
+.trend{
+
+    color: #2F5D50;
+
+}
+.a-h:hover{
+    color:#1E3A34 ;
+}
+
+.main-color{
+    color:#e45722
+}
+.main-color:hover{
+    color: #dd501b;
+}
+
+
